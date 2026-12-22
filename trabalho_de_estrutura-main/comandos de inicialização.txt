@@ -1,0 +1,14 @@
+Este projeto pode roda de outras maneiras, mas eu escolhi o usar o Maven para rodar no meu computador, para usa-lo é necessário instala-lo e usar a versão mais recente do Java pegue o arquivo pom.xml e coloque na IA para saber o que precisa para instalar.
+ 
+caso instalem o Maven para rodar o projeto basta estar na pasta raiz do mesmo e rodar os códigos abaixo:  
+
+pasta raiz => Grafos.part1\apoio_bfs_dfs>
+
+chcp 65001
+mvn clean compile
+mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java -Dexec.mainClass=br.com.parcerias.Main
+
+palavras para 4-busca: 
+Visão computacional
+Inteligência artificial
+Processamento de imagens
